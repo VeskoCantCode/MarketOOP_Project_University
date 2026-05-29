@@ -1,0 +1,1 @@
+rootProject.name = "market_final_project-java_course"
